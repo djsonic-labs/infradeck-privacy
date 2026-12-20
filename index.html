@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Datenschutz · Privacy · InfraDeck</title>
+  <style>
+:root{color-scheme:light dark;--bg:#f4f7fb;--fg:#142b43;--body:#2e475e;--accent:#006455;--line:#cbd9e4}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1926;--fg:#ecf5ff;--body:#c3d6e5;--accent:#55e0c3;--line:#314255}}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 1.35rem 3rem;max-width:49rem;font:1.04rem/1.65 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--body)}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+header{padding:1.15rem 0;border-bottom:1px solid var(--line);margin-bottom:2.2rem}
+.brand{font-size:1.35rem;font-weight:750;color:var(--fg);letter-spacing:-.04em}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;overflow-wrap:anywhere}
+h1,h2{color:var(--fg);line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(1.95rem,6.8vw,3rem);margin:.4rem 0}
+h2{font-size:1.34rem;margin:1.8rem 0 .4rem}
+p{margin:.5rem 0 1rem}
+.lead{color:var(--accent);font-weight:550;margin:0 0 2rem}
+section,footer{border-top:1px solid var(--line);margin-top:2rem;padding-top:1.2rem}
+section h2{margin:.6rem 0 1rem;font-size:1.85rem}
+footer{justify-content:flex-start;font-size:.95rem}
+footer p{margin:0}
+@media print{body{color:black;background:white}nav{display:none}}
+</style>
+</head>
+<body>
+  <header><span class="brand">InfraDeck</span><nav aria-label="Sprache"><a href="#de" lang="de">Deutsch</a><a href="#en" lang="en">English</a></nav></header>
+  <main>
+    <h1 id="de">Datenschutzerklärung</h1>
+    <p class="lead">InfraDeck 2.0.0 · vormals PVE Backup Guard · dbo_apps</p>
+<h2>Auf deinem Gerät</h2>
+<p>InfraDeck speichert Verbindungsprofile einschließlich Hostnamen, Ports, Benutzernamen und gegebenenfalls Token-IDs sowie Anzeige- und Benachrichtigungseinstellungen lokal. Gespeicherte Passwörter und Token-Geheimnisse liegen getrennt im geschützten Gerätespeicher. Falls du die App-Sperre nutzt, übernimmt Android die Authentifizierung. Du kannst Profile in der App löschen oder über Android alle lokalen App-Daten entfernen.</p>
+<h2>Verbindungen und Aktionen</h2>
+<p>Bei einer Verbindung gehen Anmeldedaten und Anfragen an das gewählte System. Die App verarbeitet Antworten wie Gastnamen, Auslastung, Auftragsverläufe und Protokolle zur Anzeige. Eine von dir gestartete Netzwerksuche kontaktiert mögliche Server im gewählten Bereich. Bei einer Konsole werden Eingaben und Bildschirminhalte mit dem Zielsystem ausgetauscht. Aktionen können auf dem Server protokolliert werden. Für diese Daten gilt die Aufbewahrung des jeweiligen Betreibers.</p>
+<h2>Was du weitergibst</h2>
+<p>Lokale Hinweise können auf dem Sperrbildschirm erscheinen. Die Benachrichtigungsrechte lassen sich in Android ändern. Die App kann Google Play nach Updates fragen. Exportierte Profildaten können Adressen und Kennungen enthalten, auch wenn Passwörter und Token-Geheimnisse ausgeschlossen sind. Exporte und versandte Nachrichten bleiben außerhalb der App bestehen. Prüfe Berichte vor dem Teilen. Bei einer Supportanfrage erhält der Support deine E-Mail-Adresse und den von dir gesendeten Inhalt zur Bearbeitung. Für Auskunft oder Löschung nutze den Kontakt unten.</p>
+<section lang="en" id="en"><h2>Privacy policy</h2>
+<p>InfraDeck keeps profiles, hostnames, ports, usernames, token IDs and preferences on your device. Passwords and token secrets are stored separately using secure storage. Android handles optional device authentication. Delete a profile in the app or clear the app’s local data in Android settings.</p>
+<p>The app sends credentials and requests to the system you select and processes guest names, resource usage, task history and logs for display. Starting discovery contacts hosts in your chosen range. Interactive sessions exchange input and screen data with the selected system. Administrators may retain server logs under their own policies.</p>
+<p>Notifications can appear on the lock screen. You can revoke notification permission in Android. The app can check Google Play for updates. Profile exports may contain addresses and identifiers but exclude passwords and token secrets. External files and sent messages survive app deletion. Review reports before sharing. Support receives your email address and any content you choose to send to respond to your request. For access or deletion requests please use the contact below.</p></section>
+<h2>Kontakt · Contact</h2><p><a href="mailto:privacy@djsonic-labs.com">privacy@djsonic-labs.com</a></p>
+  </main>
+  <footer><a href="mailto:support@djsonic-labs.com">support@djsonic-labs.com</a><p lang="en">InfraDeck is an independent app. It is not affiliated with or endorsed by Proxmox Server Solutions GmbH.</p></footer>
+</body>
+</html>
